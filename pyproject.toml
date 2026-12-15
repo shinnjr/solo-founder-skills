@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solo-founder-skills"
+version = "0.1.0"
+description = "Seven structured AI coding-agent skill workflows with frontmatter validator and installer CLI"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "All Rights Reserved" }
+
+[project.scripts]
+skill-pack = "skill_pack.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
